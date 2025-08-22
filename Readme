@@ -1,0 +1,29 @@
+Để trách overfitting cho bài toán decision tree có 1 vài cách như sau: 
+1. Giới hạn độ sâu của cây
+2. Cắt tỉa(pruning)
+
+Entropy là gì?
++ Ý nghĩa: Đo mức độ hỗn loạn của 1 tập dữ liệu
++ Công thức : H(S)=−i=1∑k​pi​log2​pi​
++ Đặc điểm : càng đồng đều, entropy càng cao
+
+Gini Index là gì?
++ Ý nghĩa: đo mức độ 'lẫn lộn' của một nút trong cây (giống Entropy nhưng khác công thức)
++ Công thức: Gini(S)=1−i=1∑k​pi2​
++ Đặc điểm: tính toán đơn giản hơn vì không có log, nhạy hơn với các giá trị xác suất lớn
+
+Infomation Gain là gì?
++ Ý nghĩa: đo mức giảm của Entropy sau khi chia dữ liệu theo một thuộc tính
++ Công thức: IG(S,A)=H(S)−v∈Values(A)∑​∣S∣∣Sv​∣​H(Sv​)
++ Information Gain = E(trước) - E(Sau)
++ Đặc điểm: nếu IG lớn -> thuộc tính đó chia dữ liệu tốt
+
+
+- Trong trường hợp một node có n mẫu và n lớp (mỗi mẫu thuộc một lớp riêng biệt), giá trị Entropy của node là: log(n)
+
+Bias: độ lệch, sử dụng để so sánh kết quả giữa train và test, bias càng lớn model càng không học được nhiều
+Variance: đo lường độ nhảy cảm của mô hình với dữ liệu mới, thiếu tính tổng quát, độ biến thiên càng cao thì mức độ dao động lớn dẫn đến overfit
+
+High bias, low Variance: underfit
+Low bias, High Variance: Overfit
+Low bias, High Variance: Là model tốt
